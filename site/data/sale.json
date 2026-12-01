@@ -2,7 +2,7 @@
   "kind": "sale",
   "channel": "sale_in_tbilisi",
   "source": "active_channel",
-  "updated_at": "2026-12-02T01:02:13+04:00",
+  "updated_at": "2026-12-02T01:31:18+04:00",
   "items": [
     {
       "id": "78178",
@@ -3828,39 +3828,6 @@
         "media/sale/76432-9.jpg"
       ],
       "image": "media/sale/76432-1.jpg"
-    },
-    {
-      "id": "76402",
-      "title": "27 Sampantebi Street",
-      "property_type": "house",
-      "price": 280,
-      "area": 552,
-      "district": "",
-      "metro": "Rustaveli",
-      "rooms": 5,
-      "floor": "",
-      "source_text": "#Kiketi 🚇#Rustaveli\n📍27 Sampantebi Street  \n\nNear By Kiketi Farm❗️\n\n🏡 #House for #Sale\n✨ #NewBuilding | #BlackFrame\n🏠 552 Sq.m | 5 Bedroom | #CentralHeating\n\n✅ #Courtyard ✅ #Balcony\n✅ #Terrace\n✅ Land 987 Sq.m\n\n❗️House is in a black frame condition\n\n💰 280.000$\n#Price270000to300000\n\n📲 @David_Tibelashvili |\n+995 599 20 67 16 #Sergi\n\n📍APARTMENTS ON MAP📍",
-      "type": "sale",
-      "channel": "sale_in_tbilisi",
-      "post_url": "https://t.me/sale_in_tbilisi/76402",
-      "published_at": "2026-11-14T09:00:01+04:00",
-      "map_url": "https://www.google.com/maps?q=41.6550395,44.6604374&entry=gps&shh=CAE&lucs=,94297699,94284484,94231188,94280568,47071704,94218641,94282134,94286869&g_ep=CAISEjI2LjE4LjAuOTA2NTA0NDMzMBgAIIgnKkgsOTQyOTc2OTksOTQyODQ0ODQsOTQyMzExODgsOTQyODA1NjgsNDcwNzE3MDQsOTQyMTg2NDEsOTQyODIxMzQsOTQyODY4NjlCAkdF&skid=e417e6c1-5c14-4a67-be0f-fa82a3cbf782&g_st=com.google.chrome.ios.OpenExtension&g_st=com.google.chrome.ios.OpenExtension",
-      "location": "",
-      "lat": 41.6550395,
-      "lon": 44.6604374,
-      "approx": false,
-      "photos": [
-        "media/sale/76402-1.jpg",
-        "media/sale/76402-2.jpg",
-        "media/sale/76402-3.jpg",
-        "media/sale/76402-4.jpg",
-        "media/sale/76402-5.jpg",
-        "media/sale/76402-6.jpg",
-        "media/sale/76402-7.jpg",
-        "media/sale/76402-8.jpg",
-        "media/sale/76402-9.jpg"
-      ],
-      "image": "media/sale/76402-1.jpg"
     },
     {
       "id": "75666",
