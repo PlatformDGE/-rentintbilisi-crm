@@ -2,8 +2,33 @@
   "kind": "rent",
   "channel": "rent_tbilisi_ge",
   "source": "active_channel",
-  "updated_at": "2026-12-04T21:31:26+04:00",
+  "updated_at": "2026-12-04T22:01:51+04:00",
   "items": [
+    {
+      "id": "560620",
+      "title": "Nice apartment in 📍Vake found a tenant 🤝👏🎉",
+      "property_type": "apartment",
+      "price": null,
+      "area": null,
+      "district": "Vake",
+      "metro": "",
+      "rooms": null,
+      "floor": "",
+      "source_text": "❗️#FlatRented\nNice apartment in 📍Vake found a tenant 🤝👏🎉\n#Vake",
+      "type": "rent",
+      "channel": "rent_tbilisi_ge",
+      "post_url": "https://t.me/rent_tbilisi_ge/560620",
+      "published_at": "2026-12-04T21:39:27+04:00",
+      "map_url": "",
+      "location": "tbilisi",
+      "lat": 41.6936283,
+      "lon": 44.8016185,
+      "approx": true,
+      "photos": [
+        "media/rent/560620-1.jpg"
+      ],
+      "image": "media/rent/560620-1.jpg"
+    },
     {
       "id": "560619",
       "title": "7 Vazha Pshavela",
