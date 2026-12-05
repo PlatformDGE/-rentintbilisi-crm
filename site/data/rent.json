@@ -2,7 +2,7 @@
   "kind": "rent",
   "channel": "rent_tbilisi_ge",
   "source": "active_channel",
-  "updated_at": "2026-12-05T22:31:27+04:00",
+  "updated_at": "2026-12-05T23:01:34+04:00",
   "items": [
     {
       "id": "561202",
@@ -520,39 +520,6 @@
         "media/rent/561055-9.jpg"
       ],
       "image": "media/rent/561055-1.jpg"
-    },
-    {
-      "id": "561045",
-      "title": "Lisi Green Urban",
-      "property_type": "apartment",
-      "price": 550,
-      "area": 45,
-      "district": "Lisi",
-      "metro": "Delisi",
-      "rooms": 1,
-      "floor": "",
-      "source_text": "#Lisi 🚇 #Delisi\n📍Lisi Green Urban \n\n❗️Available from December 16\n\n🏢 #1Bed #Apartment for #Rent \n✨ #NewBuilding | #White\n🏠45Sq.m | 5Floor | #CentralHeating | #Shower\n\n✅#Stove ✅#Conditioner  ✅#WiFi ✅#Balcony ✅#TV \n✅#Microwave \n\n✖️Dishwasher  \n\n👬Tenants: 1-2| \n🐕Pets: #NotAllowed  \n🕐 #6Month #12Month \n\n💰550$ + Deposit 550$ | \n 0% commission\n#Price500to700 \n\n📲 @David_Tibelashvili | \n+995 599 20 67 16 #Sergi\n\n📍APARTMENTS ON MAP📍",
-      "type": "rent",
-      "channel": "rent_tbilisi_ge",
-      "post_url": "https://t.me/rent_tbilisi_ge/561045",
-      "published_at": "2026-12-05T17:15:33+04:00",
-      "map_url": "https://www.google.com/maps?q=41.7399330,44.7028853&entry=gps&shh=CAE&lucs=,94297699,94275415,94284505,94231188,94280568,47071704,94218641,94282134,94286869&skid=57359df2-4970-4766-90f1-ebc2c26faaea&g_st=ic&g_st=ic&g_ep=Eg1tbF8yMDI2MDEyOF8xIOC7DCoASAJQAg%3D%3D",
-      "location": "",
-      "lat": 41.739933,
-      "lon": 44.7028853,
-      "approx": false,
-      "photos": [
-        "media/rent/561045-1.jpg",
-        "media/rent/561045-2.jpg",
-        "media/rent/561045-3.jpg",
-        "media/rent/561045-4.jpg",
-        "media/rent/561045-5.jpg",
-        "media/rent/561045-6.jpg",
-        "media/rent/561045-7.jpg",
-        "media/rent/561045-8.jpg",
-        "media/rent/561045-9.jpg"
-      ],
-      "image": "media/rent/561045-1.jpg"
     },
     {
       "id": "561044",
