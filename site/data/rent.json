@@ -2,7 +2,7 @@
   "kind": "rent",
   "channel": "rent_tbilisi_ge",
   "source": "active_channel",
-  "updated_at": "2026-12-09T13:02:16+04:00",
+  "updated_at": "2026-12-09T13:32:28+04:00",
   "items": [
     {
       "id": "564123",
@@ -10734,39 +10734,6 @@
       "approx": true,
       "photos": [],
       "image": ""
-    },
-    {
-      "id": "559622",
-      "title": "47 Merab Kostava",
-      "property_type": "commercial",
-      "price": 290,
-      "area": 21,
-      "district": "Vera",
-      "metro": "Rustaveli",
-      "rooms": null,
-      "floor": "1/3",
-      "source_text": "#Vera 🚇 #Rustaveli \n📍47 Merab Kostava \n \n⭐️ Tax Not Included! If necessary, the owner can provide tables and chairs ⭐️ \n \n🏢 #Commercial for #Rent \n✨ #OldBuilding | #Mixed \n🏠 21.76 sq.m | 1/3 Floor \n \n✅ #WiFi \n\n✖️ Elevator   ✖️ ParkingPlace  ✖️ Conditioner \n \n🐕Pets: #NotAllowed \n🕐 #6Month \n \n💰 290$ + Deposit 290$ \n0% Commission \n#Price0to300 \n \n📲 @David_Tibelashvili |  \n+995 599 20 67 16 #Giorgi \n \n📍APARTMENTS ON MAP📍",
-      "type": "rent",
-      "channel": "rent_tbilisi_ge",
-      "post_url": "https://t.me/rent_tbilisi_ge/559622",
-      "published_at": "2026-12-02T16:15:35+04:00",
-      "map_url": "https://www.google.com/maps?q=41.7095453,44.7853495&entry=gps&shh=CAE&lucs=,94297699,94231188,94280568,47071704,94218641,94282134,100813464,94286869,100820247,100822504&g_ep=CAISEjI2LjMyLjUuOTU4MDQ3MzAzMBgAIIgnKl0sOTQyOTc2OTksOTQyMzExODgsOTQyODA1NjgsNDcwNzE3MDQsOTQyMTg2NDEsOTQyODIxMzQsMTAwODEzNDY0LDk0Mjg2ODY5LDEwMDgyMDI0NywxMDA4MjI1MDRCAkdF&skid=44db966f-58e4-4fff-b8eb-4fa3109f4800&g_st=ic&g_st=ic",
-      "location": "",
-      "lat": 41.7095453,
-      "lon": 44.7853495,
-      "approx": false,
-      "photos": [
-        "media/rent/559622-1.jpg",
-        "media/rent/559622-2.jpg",
-        "media/rent/559622-3.jpg",
-        "media/rent/559622-4.jpg",
-        "media/rent/559622-5.jpg",
-        "media/rent/559622-6.jpg",
-        "media/rent/559622-7.jpg",
-        "media/rent/559622-8.jpg",
-        "media/rent/559622-9.jpg"
-      ],
-      "image": "media/rent/559622-1.jpg"
     },
     {
       "id": "559596",
