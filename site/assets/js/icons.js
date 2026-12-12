@@ -57,3 +57,10 @@ export function icon(name, cls = '') {
 // Vector logo traced from the brand files (site/assets/img/brand/).
 export const logo = (cls = '') =>
   `<img class="logo ${cls}" src="assets/img/brand/${cls.includes('logo-light') ? 'logo-white' : 'logo'}.svg" alt="Homes in Georgia" width="132" height="40">`;
+
+// New Year season (December 1 – January 14, old New Year included): the header logo wears a Santa hat.
+// Outside the season this returns the plain logo, so the hat leaves by itself without a deploy.
+const isNewYearSeason = (d = new Date()) => d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 14);
+export const headerLogo = () => isNewYearSeason()
+  ? `<span class="logo-festive">${logo()}<img class="santa-hat" src="assets/img/brand/santa-hat.svg" alt="" aria-hidden="true"></span>`
+  : logo();

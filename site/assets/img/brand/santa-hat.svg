@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="116 400 1060 408" aria-hidden="true">
+<!-- Made with Claude (Anthropic) · © Homes in Georgia · Created by Irakli Kvirkvelia -->
+<!-- New Year Santa hat for the header logo. Same width and bottom edge as logo.svg (viewBox 116 486 1060 322), extended 86 units upward. -->
+<style>
+  .hat { transform-box: fill-box; transform-origin: 20% 90%; animation: sway 4s ease-in-out infinite; }
+  @keyframes sway { 0%, 70%, 100% { transform: rotate(0deg); } 80% { transform: rotate(-4deg); } 90% { transform: rotate(2deg); } }
+  @media (prefers-reduced-motion: reduce) { .hat { animation: none; } }
+</style>
+<g transform="translate(92 410) rotate(-14 90 70) scale(1.6)">
+  <g class="hat">
+    <path d="M14 76 C 22 44, 46 14, 78 12 C 98 11, 110 22, 112 44 C 104 34, 94 30, 86 34 C 96 48, 102 62, 104 76 Z" fill="#D7263D"/>
+    <path d="M30 70 C 38 46, 56 24, 78 20 C 64 30, 52 50, 46 72 Z" fill="#fff" opacity=".18"/>
+    <rect x="4" y="70" width="108" height="24" rx="12" fill="#fff" stroke="#E3E8F0" stroke-width="1.5"/>
+    <circle cx="112" cy="48" r="11" fill="#fff" stroke="#E3E8F0" stroke-width="1.5"/>
+  </g>
+</g>
+</svg>

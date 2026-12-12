@@ -1,6 +1,6 @@
 // Made with Claude (Anthropic) · © Homes in Georgia · Created by Irakli Kvirkvelia
 import { t, getLang, setLang, languages, localeOf } from './i18n.js';
-import { icon, logo } from './icons.js';
+import { icon, logo, headerLogo } from './icons.js';
 import { curChip, langChip } from './header-controls.js';
 import { SERVICES, GROUPS, CONTACT, CHANNELS, SOCIALS, OFFICE_MAP, telegramHref, phoneHref, whatsappHref, markLive } from './config.js';
 import { esc, installInteractions, serviceIcon, loadingView, errorView } from './components.js';
@@ -46,7 +46,7 @@ function renderHeader() {
   const favs = favIds().length;
   header.innerHTML = `
   <div class="container nav">
-    <a class="brand" href="#/" aria-label="Homes in Georgia">${logo()}</a>
+    <a class="brand" href="#/" aria-label="Homes in Georgia">${headerLogo()}</a>
     <nav class="nav-main" aria-label="main">
       ${Object.keys(GROUPS).map(g => `<div class="nav-drop"><button type="button" class="nav-link" aria-haspopup="true" aria-expanded="false">${t('nav.' + g)}${icon('down')}</button>${megaMenu(g)}</div>`).join('')}
       <a class="nav-link nav-map" href="#/map">${icon('map')}${t('nav.map')}</a>

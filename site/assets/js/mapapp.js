@@ -3,7 +3,7 @@
 // the address (?price=-1000&district=Vake&ch=…), so any filtered view is a link
 // that can be sent to a client. "Details" opens the listing on the main site.
 import { t, getLang, setLang, languages } from './i18n.js';
-import { icon, logo } from './icons.js';
+import { icon, headerLogo } from './icons.js';
 import { curChip, langChip } from './header-controls.js';
 import { initAnalytics } from './analytics.js';
 import { markLive } from './config.js';
@@ -28,7 +28,7 @@ function writeState(q) {
 function renderBar() {
   const n = activeCount(parseFilters(params())) + (params().get('q') ? 1 : 0);
   bar.innerHTML = `
-    <a class="brand" href="./" aria-label="Homes in Georgia">${logo()}</a>
+    <a class="brand" href="./" aria-label="Homes in Georgia">${headerLogo()}</a>
     <button type="button" class="btn btn-light mbar-filter" data-open-filters>${icon('sliders')}<span>${esc(t('f.title'))}</span>${n ? `<b class="nbadge">${n}</b>` : ''}</button>
     ${curChip()}
     ${langChip()}

@@ -1787,3 +1787,8 @@ html[data-theme="dark"] .map-locate a.on { color: #6EA8FF !important; }
 @keyframes me-pulse { from { transform: scale(.5); opacity: 1; } to { transform: scale(1.6); opacity: 0; } }
 .me-ring { fill: #1A73E8; fill-opacity: .1; stroke: #1A73E8; stroke-opacity: .35; }
 @media (prefers-reduced-motion: reduce) { .me-dot i::after, .map-locate a.busy svg { animation: none; } }
+
+/* New Year: Santa hat on the header logo (icons.js headerLogo, December 1 – January 14).
+   The hat file shares the logo's width and bottom edge, so it scales with every logo size. */
+.logo-festive { position: relative; display: inline-flex; }
+.logo-festive .santa-hat { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; pointer-events: none; }
