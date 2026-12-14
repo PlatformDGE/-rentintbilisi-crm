@@ -2,8 +2,33 @@
   "kind": "homes",
   "channel": "homesingeorgia",
   "source": "active_channel",
-  "updated_at": "2026-12-14T11:02:05+04:00",
+  "updated_at": "2026-12-14T11:31:27+04:00",
   "items": [
+    {
+      "id": "6113",
+      "title": "Commercial space in 📍Vake has found a business 🤝👏🎉",
+      "property_type": "commercial",
+      "price": null,
+      "area": null,
+      "district": "Vake",
+      "metro": "",
+      "rooms": null,
+      "floor": "",
+      "source_text": "❗️#Rented\nCommercial space in 📍Vake has found a business 🤝👏🎉\n#Vake",
+      "type": "homes",
+      "channel": "homesingeorgia",
+      "post_url": "https://t.me/homesingeorgia/6113",
+      "published_at": "2026-12-14T11:30:15+04:00",
+      "map_url": "",
+      "location": "tbilisi",
+      "lat": 41.6936283,
+      "lon": 44.8016185,
+      "approx": true,
+      "photos": [
+        "media/homes/6113-1.jpg"
+      ],
+      "image": "media/homes/6113-1.jpg"
+    },
     {
       "id": "6103",
       "title": "8 Berbuki St",
