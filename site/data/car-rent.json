@@ -2,7 +2,7 @@
   "kind": "car-rent",
   "channel": "CarsRentInGeorgia",
   "source": "active_channel",
-  "updated_at": "2026-12-15T05:01:51+04:00",
+  "updated_at": "2026-12-15T05:31:29+04:00",
   "items": [
     {
       "id": "4869",
@@ -86,9 +86,9 @@
       "post_url": "https://t.me/CarsRentInGeorgia/4849",
       "published_at": "2026-12-14T15:35:37+04:00",
       "map_url": "https://maps.app.goo.gl/Nz3149GoTf3p1pjD9?g_st=ic",
-      "location": "1 lekh k'achinsk'is kucha, tbilisi",
-      "lat": 41.687491135436,
-      "lon": 44.833461429783,
+      "location": "tbilisi",
+      "lat": 41.6936283,
+      "lon": 44.8016185,
       "approx": true,
       "photos": [
         "media/car-rent/4849-1.jpg",
@@ -218,9 +218,9 @@
       "post_url": "https://t.me/CarsRentInGeorgia/4809",
       "published_at": "2026-12-14T11:00:01+04:00",
       "map_url": "https://maps.app.goo.gl/pzP8YksmNvXC52fL6?g_st=ic",
-      "location": "1 lekh k'achinsk'is kucha, tbilisi",
-      "lat": 41.687491135436,
-      "lon": 44.833461429783,
+      "location": "Chevrolet",
+      "lat": 41.7856297,
+      "lon": 44.7704185,
       "approx": true,
       "photos": [
         "media/car-rent/4809-1.jpg",
@@ -350,9 +350,9 @@
       "post_url": "https://t.me/CarsRentInGeorgia/4769",
       "published_at": "2026-12-13T16:10:44+04:00",
       "map_url": "https://maps.app.goo.gl/pzP8YksmNvXC52fL6?g_st=ic",
-      "location": "1 lekh k'achinsk'is kucha, tbilisi",
-      "lat": 41.687491135436,
-      "lon": 44.833461429783,
+      "location": "tbilisi",
+      "lat": 41.6936283,
+      "lon": 44.8016185,
       "approx": true,
       "photos": [
         "media/car-rent/4769-1.jpg",
