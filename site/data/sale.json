@@ -2,8 +2,33 @@
   "kind": "sale",
   "channel": "sale_in_tbilisi",
   "source": "active_channel",
-  "updated_at": "2026-12-17T14:31:51+04:00",
+  "updated_at": "2026-12-17T15:02:06+04:00",
   "items": [
+    {
+      "id": "79714",
+      "title": "Nice apartment in 📍Saburtalo found a new owner 🤝👏🎉",
+      "property_type": "apartment",
+      "price": null,
+      "area": null,
+      "district": "Saburtalo",
+      "metro": "",
+      "rooms": null,
+      "floor": "",
+      "source_text": "❗️#Sold\nNice apartment in 📍Saburtalo found a new owner 🤝👏🎉\n#Saburtalo",
+      "type": "sale",
+      "channel": "sale_in_tbilisi",
+      "post_url": "https://t.me/sale_in_tbilisi/79714",
+      "published_at": "2026-12-17T14:55:17+04:00",
+      "map_url": "",
+      "location": "Saburtalo",
+      "lat": 41.71667,
+      "lon": 44.75,
+      "approx": true,
+      "photos": [
+        "media/sale/79714-1.jpg"
+      ],
+      "image": "media/sale/79714-1.jpg"
+    },
     {
       "id": "79694",
       "title": "109 Fermtserta St",
