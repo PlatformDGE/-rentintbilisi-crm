@@ -2,7 +2,7 @@
   "kind": "rent",
   "channel": "rent_tbilisi_ge",
   "source": "active_channel",
-  "updated_at": "2026-12-21T22:02:14+04:00",
+  "updated_at": "2026-12-21T22:32:13+04:00",
   "items": [
     {
       "id": "572849",
@@ -278,39 +278,6 @@
       "image": "media/rent/572787-1.jpg"
     },
     {
-      "id": "572777",
-      "title": "Berbuki Street 1",
-      "property_type": "house",
-      "price": 1250,
-      "area": 60,
-      "district": "Saburtalo",
-      "metro": "",
-      "rooms": 1,
-      "floor": "16/24",
-      "source_text": "#Saburtalo 🚇 #TCUniversity\n📍Berbuki Street 1\n\n⭐️ New apartment that has never been lived in, smart home system, full range of household appliances, digital door lock ⭐️\n\n🏢 #1Bed #Apartment for #Rent\n✨ #NewBuilding | #New\n🏠 60 sq.m | 16/24 Floor | #CentralHeating | #1Bathroom\n\n✅ #Balcony  ✅ #Terrace  ✅ #Courtyard\n✅ #WiFi  ✅ #TV  ✅ #Shower\n✅ #Dishwasher  ✅ #Stove  ✅ #Microwave\n✅ #VacuumCleaner  ✅ #Elevator  ✅ #Oven\n✅ #Conditioner\n✖️ #ParkingPlace\n\n👬Tenants: 1-2\n🐕Pets: #ByAgreement\n🕐 #6Month #9Month #12Month\n\n💰 1250$ + Deposit 1250$\n0% Commission\n#Price1200plus\n\n📲 @David_Tibelashvili | \n+995 599 20 67 16 #Michel\n\n🌟 Check all listings | Reviews\n\n📱 Instagram 🗳 FB 🌐 Website\n\n📍 ON THE MAP | 💬 CONTACT",
-      "type": "rent",
-      "channel": "rent_tbilisi_ge",
-      "post_url": "https://t.me/rent_tbilisi_ge/572777",
-      "published_at": "2026-12-21T20:45:05+04:00",
-      "map_url": "https://maps.google.com/?q=41.717804,44.7801418",
-      "location": "",
-      "lat": 41.717804,
-      "lon": 44.7801418,
-      "approx": false,
-      "photos": [
-        "media/rent/572777-1.jpg",
-        "media/rent/572777-2.jpg",
-        "media/rent/572777-3.jpg",
-        "media/rent/572777-4.jpg",
-        "media/rent/572777-5.jpg",
-        "media/rent/572777-6.jpg",
-        "media/rent/572777-7.jpg",
-        "media/rent/572777-8.jpg",
-        "media/rent/572777-9.jpg"
-      ],
-      "image": "media/rent/572777-1.jpg"
-    },
-    {
       "id": "572767",
       "title": "1/5 Mikheili Tsinamdzghvrishvili St",
       "property_type": "apartment",
@@ -507,39 +474,6 @@
         "media/rent/572717-9.jpg"
       ],
       "image": "media/rent/572717-1.jpg"
-    },
-    {
-      "id": "572707",
-      "title": "Korneli Kekelidze Street 14",
-      "property_type": "apartment",
-      "price": 1100,
-      "area": 64,
-      "district": "Vake",
-      "metro": "Rustaveli",
-      "rooms": 1,
-      "floor": "5/8",
-      "source_text": "#Vake 🚇 #Rustaveli\n📍Korneli Kekelidze Street 14\n\n🏢 #1Bed #Apartment for #Rent\n✨ #OldBuilding | #Mixed\n🏠 64 sq.m | 5/8 Floor | #CentralHeating | #1Bathroom\n\n✅ #Balcony  ✅ #Terrace  ✅ #WiFi\n✅ #TV  ✅ #Shower  ✅ #Dishwasher\n✅ #Stove  ✅ #Microwave  ✅ #VacuumCleaner\n✅ #Elevator  ✅ #Oven  ✅ #Conditioner\n✖️ #ParkingPlace\n\n👬Tenants: 1-2\n🐕Pets: #ByAgreement\n🕐 #6Month #9Month #12Month\n\n💰 1100$ + Deposit 1100$\n0% Commission\n#Price900to1200\n\n📲 @David_Tibelashvili | \n+995 599 20 67 16 #Michel\n\n🌟 Check all listings | Reviews\n\n📱 Instagram 🗳 FB 🌐 Website\n\n📍 ON THE MAP | 💬 CONTACT",
-      "type": "rent",
-      "channel": "rent_tbilisi_ge",
-      "post_url": "https://t.me/rent_tbilisi_ge/572707",
-      "published_at": "2026-12-21T17:45:06+04:00",
-      "map_url": "https://maps.google.com/?q=41.7064275,44.7779835",
-      "location": "",
-      "lat": 41.7064275,
-      "lon": 44.7779835,
-      "approx": false,
-      "photos": [
-        "media/rent/572707-1.jpg",
-        "media/rent/572707-2.jpg",
-        "media/rent/572707-3.jpg",
-        "media/rent/572707-4.jpg",
-        "media/rent/572707-5.jpg",
-        "media/rent/572707-6.jpg",
-        "media/rent/572707-7.jpg",
-        "media/rent/572707-8.jpg",
-        "media/rent/572707-9.jpg"
-      ],
-      "image": "media/rent/572707-1.jpg"
     },
     {
       "id": "572697",
