@@ -2,7 +2,7 @@
   "kind": "sale",
   "channel": "sale_in_tbilisi",
   "source": "active_channel",
-  "updated_at": "2026-12-22T10:32:09+04:00",
+  "updated_at": "2026-12-22T11:02:23+04:00",
   "items": [
     {
       "id": "80187",
@@ -168,39 +168,6 @@
         "media/sale/80137-9.jpg"
       ],
       "image": "media/sale/80137-1.jpg"
-    },
-    {
-      "id": "80127",
-      "title": "31 Asmati St",
-      "property_type": "apartment",
-      "price": 106,
-      "area": 78,
-      "district": "Digomi",
-      "metro": "",
-      "rooms": 2,
-      "floor": "8/9",
-      "source_text": "#Dididigomi 🚇 #Sarajishvili\n📍 31 Asmati St\n\n🏢#2Bed #Apartment for #Sale \n✨ #NewBuilding | #White\n🏠78 Sq.m | 8/9 Floor \n\n✅ #Elevator  ✅ #Terrace \n\n💰 106.000$\n#Price90000to120000\n\n📲 @David_Tibelashvili | \n+995 599 20 67 16 #Viktoriia \n\n📍APARTMENTS ON MAP📍",
-      "type": "sale",
-      "channel": "sale_in_tbilisi",
-      "post_url": "https://t.me/sale_in_tbilisi/80127",
-      "published_at": "2026-12-21T16:25:42+04:00",
-      "map_url": "https://www.google.com/maps/place/31+Asmati+St,+T'bilisi/@41.7850037,44.7593795,16z/data=!4m5!3m4!1s0x40446de155bcd199:0xade560c8224cbf36!8m2!3d41.7850037!4d44.7593795?utm_campaign=ml-sul&g_ep=Eg1tbF8yMDI2MDkxM18wIJvbDyoASAJQAg%3D%3D",
-      "location": "31 Asmati St, T'bilisi",
-      "lat": 41.7850037,
-      "lon": 44.7593795,
-      "approx": false,
-      "photos": [
-        "media/sale/80127-1.jpg",
-        "media/sale/80127-2.jpg",
-        "media/sale/80127-3.jpg",
-        "media/sale/80127-4.jpg",
-        "media/sale/80127-5.jpg",
-        "media/sale/80127-6.jpg",
-        "media/sale/80127-7.jpg",
-        "media/sale/80127-8.jpg",
-        "media/sale/80127-9.jpg"
-      ],
-      "image": "media/sale/80127-1.jpg"
     },
     {
       "id": "80126",
