@@ -2,7 +2,7 @@
   "kind": "sale",
   "channel": "sale_in_tbilisi",
   "source": "active_channel",
-  "updated_at": "2026-12-23T18:32:28+04:00",
+  "updated_at": "2026-12-23T19:02:22+04:00",
   "items": [
     {
       "id": "80367",
@@ -20,10 +20,10 @@
       "post_url": "https://t.me/sale_in_tbilisi/80367",
       "published_at": "2026-12-23T18:10:43+04:00",
       "map_url": "https://maps.app.goo.gl/Xtzas3zgCqhp5Bg57",
-      "location": "Tbilisi",
-      "lat": 41.69411,
-      "lon": 44.83368,
-      "approx": true,
+      "location": "",
+      "lat": 41.7410556,
+      "lon": 44.7485556,
+      "approx": false,
       "photos": [
         "media/sale/80367-1.jpg",
         "media/sale/80367-2.jpg",
@@ -7302,9 +7302,9 @@
       "post_url": "https://t.me/sale_in_tbilisi/64370",
       "published_at": "2026-07-24T18:03:53+04:00",
       "map_url": "https://maps.app.goo.gl/xg3nq4fQtUMk25ok6?g_st=ic",
-      "location": "თეიმურაზ ბოჭორიშვილის ქუჩა, გლდანის ლუწი მიკრორაიონები, გლდანის რაიონი, თბილისი, 0167, საქართველო",
-      "lat": 41.7913901,
-      "lon": 44.8090009,
+      "location": "angia boch'orishvilis kucha, tbilisi",
+      "lat": 41.792650248504,
+      "lon": 44.82470169288,
       "approx": true,
       "photos": [
         "media/sale/64370-1.jpg",
