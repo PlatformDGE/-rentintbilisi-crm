@@ -2,8 +2,33 @@
   "kind": "rent",
   "channel": "rent_tbilisi_ge",
   "source": "active_channel",
-  "updated_at": "2026-12-27T22:23:48+04:00",
+  "updated_at": "2026-12-27T22:32:16+04:00",
   "items": [
+    {
+      "id": "576510",
+      "title": "Nice apartment in 📍Saburtalo found a tenant 🤝👏🎉",
+      "property_type": "apartment",
+      "price": null,
+      "area": null,
+      "district": "Saburtalo",
+      "metro": "",
+      "rooms": null,
+      "floor": "",
+      "source_text": "❗️#FlatRented\nNice apartment in 📍Saburtalo found a tenant 🤝👏🎉\n#Saburtalo",
+      "type": "rent",
+      "channel": "rent_tbilisi_ge",
+      "post_url": "https://t.me/rent_tbilisi_ge/576510",
+      "published_at": "2026-12-27T22:27:05+04:00",
+      "map_url": "",
+      "location": "Saburtalo",
+      "lat": 41.71667,
+      "lon": 44.75,
+      "approx": true,
+      "photos": [
+        "media/rent/576510-1.jpg"
+      ],
+      "image": "media/rent/576510-1.jpg"
+    },
     {
       "id": "576490",
       "title": "Outlook Vake",
@@ -1208,39 +1233,6 @@
         "media/rent/576138-9.jpg"
       ],
       "image": "media/rent/576138-1.jpg"
-    },
-    {
-      "id": "576128",
-      "title": "Archil Tsagareli Street 60",
-      "property_type": "apartment",
-      "price": 800,
-      "area": 72,
-      "district": "Saburtalo",
-      "metro": "",
-      "rooms": 1,
-      "floor": "5/10",
-      "source_text": "#Saburtalo 🚇 #MCUniversity\n📍Archil Tsagareli Street 60\n\n⭐️ No one lived ⭐️\n\n❗️#Exclusive\n\n🏢 #1Bed #Apartment for #Rent\n✨ #NewBuilding | #New\n🏠 72 sq.m | 5/10 Floor | #CentralHeating | #1Bathroom\n\n✅ #Balcony  ✅ #WiFi  ✅ #SmartTV\n✅ #Shower  ✅ #Dishwasher  ✅ #Stove\n✅ #VacuumCleaner  ✅ #Elevator  ✅ #Oven\n✅ #Conditioner\n✖️ #ParkingPlace\n\n👬Tenants: 1-2\n🐕Pets: #NotAllowed\n🕐 #6Month #12Month\n📅 Available now\n\n💰 800$ + Deposit 800$\n0% Commission\n#Price700to900\n\n📲 @David_Tibelashvili | \n+995 599 20 67 16 #Daniil\n\n🌟 Check all listings | Reviews\n\n📱 Instagram 🗳 FB 🌐 Website\n\n📍 ON THE MAP | 💬 HOMES BOT",
-      "type": "rent",
-      "channel": "rent_tbilisi_ge",
-      "post_url": "https://t.me/rent_tbilisi_ge/576128",
-      "published_at": "2026-12-27T11:18:51+04:00",
-      "map_url": "https://maps.google.com/?q=41.7234271,44.7638396",
-      "location": "",
-      "lat": 41.7234271,
-      "lon": 44.7638396,
-      "approx": false,
-      "photos": [
-        "media/rent/576128-1.jpg",
-        "media/rent/576128-2.jpg",
-        "media/rent/576128-3.jpg",
-        "media/rent/576128-4.jpg",
-        "media/rent/576128-5.jpg",
-        "media/rent/576128-6.jpg",
-        "media/rent/576128-7.jpg",
-        "media/rent/576128-8.jpg",
-        "media/rent/576128-9.jpg"
-      ],
-      "image": "media/rent/576128-1.jpg"
     },
     {
       "id": "576118",
