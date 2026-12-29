@@ -2,7 +2,7 @@
   "kind": "rent",
   "channel": "rent_tbilisi_ge",
   "source": "active_channel",
-  "updated_at": "2026-12-29T13:32:08+04:00",
+  "updated_at": "2026-12-29T14:03:10+04:00",
   "items": [
     {
       "id": "577283",
@@ -803,10 +803,10 @@
       "channel": "rent_tbilisi_ge",
       "post_url": "https://t.me/rent_tbilisi_ge/577052",
       "published_at": "2026-12-29T09:09:23+04:00",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=3+Merab+Aleksidze+III+Turn,+Tbilisi,+Tbilisi",
-      "location": "3 merab aleksidzis kucha, tbilisi",
-      "lat": 41.715547908896,
-      "lon": 44.783675002299,
+      "map_url": "https://maps.google.com/?q=41.71876632379912,44.78253543376922",
+      "location": "",
+      "lat": 41.71876632379912,
+      "lon": 44.78253543376922,
       "approx": false,
       "photos": [
         "media/rent/577052-1.jpg",
