@@ -2,7 +2,7 @@
   "kind": "sale",
   "channel": "sale_in_tbilisi",
   "source": "active_channel",
-  "updated_at": "2026-12-29T19:32:17+04:00",
+  "updated_at": "2026-12-29T20:02:23+04:00",
   "items": [
     {
       "id": "81029",
@@ -26,6 +26,7 @@
       "approx": false,
       "photos": [
         "media/sale/81029-1.jpg",
+        "media/sale/81029-2.jpg",
         "media/sale/81029-3.jpg",
         "media/sale/81029-4.jpg",
         "media/sale/81029-5.jpg",
