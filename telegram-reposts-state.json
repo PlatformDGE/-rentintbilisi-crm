@@ -1,1210 +1,1210 @@
 {
   "timezone": "Asia/Tbilisi",
-  "date": "2026-12-31",
-  "window_start": "2026-12-31T10:00:00+04:00",
-  "window_end": "2026-12-31T22:00:00+04:00",
-  "baseline_created_at": "2026-12-31T18:14:27+04:00",
+  "date": "2027-01-01",
+  "window_start": "2027-01-01T10:00:00+04:00",
+  "window_end": "2027-01-01T22:00:00+04:00",
+  "baseline_created_at": "2027-01-01T18:48:07+04:00",
   "baseline_created_late": true,
   "messages": {
-    "578366": {
+    "578807": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578365": {
+    "578806": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578364": {
+    "578805": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578363": {
+    "578804": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578362": {
+    "578803": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578361": {
+    "578802": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578360": {
+    "578801": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578359": {
+    "578800": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578358": {
+    "578799": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578357": {
+    "578798": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:46:49+04:00"
+      "published_at": "2027-01-01T18:45:37+04:00"
     },
-    "578356": {
+    "578797": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:31+04:00"
     },
-    "578355": {
+    "578796": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:31+04:00"
     },
-    "578354": {
+    "578795": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:31+04:00"
     },
-    "578353": {
+    "578794": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:31+04:00"
     },
-    "578352": {
+    "578793": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:30+04:00"
     },
-    "578351": {
+    "578792": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:30+04:00"
     },
-    "578350": {
+    "578791": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:30+04:00"
     },
-    "578349": {
+    "578790": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:30+04:00"
     },
-    "578348": {
+    "578789": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:30+04:00"
     },
-    "578347": {
+    "578788": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T17:15:19+04:00"
+      "published_at": "2027-01-01T18:15:30+04:00"
     },
-    "578346": {
+    "578787": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:28+04:00"
     },
-    "578345": {
+    "578786": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:28+04:00"
     },
-    "578344": {
+    "578785": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:28+04:00"
     },
-    "578343": {
+    "578784": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:28+04:00"
     },
-    "578342": {
+    "578783": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:28+04:00"
     },
-    "578341": {
+    "578782": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:28+04:00"
     },
-    "578340": {
+    "578781": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:28+04:00"
     },
-    "578339": {
+    "578780": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:27+04:00"
     },
-    "578338": {
+    "578779": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:27+04:00"
     },
-    "578337": {
+    "578778": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:45:38+04:00"
+      "published_at": "2027-01-01T17:56:27+04:00"
     },
-    "578336": {
+    "578777": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578335": {
+    "578776": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578334": {
+    "578775": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578333": {
+    "578774": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578332": {
+    "578773": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578331": {
+    "578772": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578330": {
+    "578771": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578329": {
+    "578770": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578328": {
+    "578769": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578327": {
+    "578768": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T16:16:31+04:00"
+      "published_at": "2027-01-01T17:55:28+04:00"
     },
-    "578326": {
+    "578767": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:19+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578325": {
+    "578766": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578324": {
+    "578765": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578323": {
+    "578764": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578322": {
+    "578763": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578321": {
+    "578762": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578320": {
+    "578761": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578319": {
+    "578760": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578318": {
+    "578759": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578317": {
+    "578758": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:45:18+04:00"
+      "published_at": "2027-01-01T17:45:27+04:00"
     },
-    "578316": {
+    "578757": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:15+04:00"
     },
-    "578315": {
+    "578756": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:15+04:00"
     },
-    "578314": {
+    "578755": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578313": {
+    "578754": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578312": {
+    "578753": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578311": {
+    "578752": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578310": {
+    "578751": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578309": {
+    "578750": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578308": {
+    "578749": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T15:15:21+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578307": {
+    "578748": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:20:14+04:00"
     },
-    "578306": {
+    "578747": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:16+04:00"
     },
-    "578305": {
+    "578746": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:16+04:00"
     },
-    "578304": {
+    "578745": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:16+04:00"
     },
-    "578303": {
+    "578744": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:15+04:00"
     },
-    "578302": {
+    "578743": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:15+04:00"
     },
-    "578301": {
+    "578742": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:15+04:00"
     },
-    "578300": {
+    "578741": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:15+04:00"
     },
-    "578299": {
+    "578740": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:15+04:00"
     },
-    "578298": {
+    "578739": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:50:00+04:00"
+      "published_at": "2027-01-01T17:15:15+04:00"
     },
-    "578297": {
+    "578738": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:35+04:00"
+      "published_at": "2027-01-01T17:15:15+04:00"
     },
-    "578296": {
+    "578737": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:35+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578295": {
+    "578736": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:35+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578294": {
+    "578735": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:35+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578293": {
+    "578734": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:34+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578292": {
+    "578733": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:34+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578291": {
+    "578732": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:34+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578290": {
+    "578731": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:34+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578289": {
+    "578730": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:34+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578288": {
+    "578729": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:22:34+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578287": {
+    "578728": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T16:22:09+04:00"
     },
-    "578286": {
+    "578727": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578285": {
+    "578726": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578284": {
+    "578725": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578283": {
+    "578724": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578282": {
+    "578723": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578281": {
+    "578722": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578280": {
+    "578721": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578279": {
+    "578720": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578278": {
+    "578719": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:21:18+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578277": {
+    "578718": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:57+04:00"
+      "published_at": "2027-01-01T15:46:11+04:00"
     },
-    "578276": {
+    "578717": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:57+04:00"
+      "published_at": "2027-01-01T15:20:10+04:00"
     },
-    "578275": {
+    "578716": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:57+04:00"
+      "published_at": "2027-01-01T15:20:10+04:00"
     },
-    "578274": {
+    "578715": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:56+04:00"
+      "published_at": "2027-01-01T15:20:10+04:00"
     },
-    "578273": {
+    "578714": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:56+04:00"
+      "published_at": "2027-01-01T15:20:10+04:00"
     },
-    "578272": {
+    "578713": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:56+04:00"
+      "published_at": "2027-01-01T15:20:09+04:00"
     },
-    "578271": {
+    "578712": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:56+04:00"
+      "published_at": "2027-01-01T15:20:09+04:00"
     },
-    "578270": {
+    "578711": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:56+04:00"
+      "published_at": "2027-01-01T15:20:09+04:00"
     },
-    "578269": {
+    "578710": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:56+04:00"
+      "published_at": "2027-01-01T15:20:09+04:00"
     },
-    "578268": {
+    "578709": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T14:16:56+04:00"
+      "published_at": "2027-01-01T15:20:09+04:00"
     },
-    "578247": {
+    "578708": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:20:09+04:00"
     },
-    "578246": {
+    "578707": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578245": {
+    "578706": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578244": {
+    "578705": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578243": {
+    "578704": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578242": {
+    "578703": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578241": {
+    "578702": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578240": {
+    "578701": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578239": {
+    "578700": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578238": {
+    "578699": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T13:16:54+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578237": {
+    "578698": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:16:38+04:00"
     },
-    "578236": {
+    "578697": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:37+04:00"
     },
-    "578235": {
+    "578696": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578234": {
+    "578695": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578233": {
+    "578694": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578232": {
+    "578693": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578231": {
+    "578692": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578230": {
+    "578691": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578229": {
+    "578690": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578228": {
+    "578689": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:46:42+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578227": {
+    "578688": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:06+04:00"
+      "published_at": "2027-01-01T15:10:36+04:00"
     },
-    "578226": {
+    "578687": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:06+04:00"
+      "published_at": "2027-01-01T14:45:27+04:00"
     },
-    "578225": {
+    "578686": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:06+04:00"
+      "published_at": "2027-01-01T14:45:27+04:00"
     },
-    "578224": {
+    "578685": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:06+04:00"
+      "published_at": "2027-01-01T14:45:27+04:00"
     },
-    "578223": {
+    "578684": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:06+04:00"
+      "published_at": "2027-01-01T14:45:27+04:00"
     },
-    "578222": {
+    "578683": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:05+04:00"
+      "published_at": "2027-01-01T14:45:27+04:00"
     },
-    "578221": {
+    "578682": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:05+04:00"
+      "published_at": "2027-01-01T14:45:27+04:00"
     },
-    "578220": {
+    "578681": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:05+04:00"
+      "published_at": "2027-01-01T14:45:26+04:00"
     },
-    "578219": {
+    "578680": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:05+04:00"
+      "published_at": "2027-01-01T14:45:26+04:00"
     },
-    "578218": {
+    "578679": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:15:05+04:00"
+      "published_at": "2027-01-01T14:45:26+04:00"
     },
-    "578217": {
+    "578678": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T12:03:30+04:00"
+      "published_at": "2027-01-01T14:45:26+04:00"
     },
-    "578216": {
+    "578677": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:20+04:00"
     },
-    "578215": {
+    "578676": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:20+04:00"
     },
-    "578214": {
+    "578675": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:20+04:00"
     },
-    "578213": {
+    "578674": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:20+04:00"
     },
-    "578212": {
+    "578673": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:20+04:00"
     },
-    "578211": {
+    "578672": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:20+04:00"
     },
-    "578210": {
+    "578671": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:19+04:00"
     },
-    "578209": {
+    "578670": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:19+04:00"
     },
-    "578208": {
+    "578669": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:19+04:00"
     },
-    "578207": {
+    "578668": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:45:11+04:00"
+      "published_at": "2027-01-01T14:15:19+04:00"
     },
-    "578206": {
+    "578667": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578205": {
+    "578666": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578204": {
+    "578665": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578203": {
+    "578664": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578202": {
+    "578663": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578201": {
+    "578662": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578200": {
+    "578661": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578199": {
+    "578660": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578198": {
+    "578659": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578197": {
+    "578658": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:32:14+04:00"
+      "published_at": "2027-01-01T13:46:42+04:00"
     },
-    "578176": {
+    "578657": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578175": {
+    "578656": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578174": {
+    "578655": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578173": {
+    "578654": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578172": {
+    "578653": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578171": {
+    "578652": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578170": {
+    "578651": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578169": {
+    "578650": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578168": {
+    "578649": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578167": {
+    "578648": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T11:01:02+04:00"
+      "published_at": "2027-01-01T13:15:54+04:00"
     },
-    "578166": {
+    "578647": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578165": {
+    "578646": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578164": {
+    "578645": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578163": {
+    "578644": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578162": {
+    "578643": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578161": {
+    "578642": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578160": {
+    "578641": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578159": {
+    "578640": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578158": {
+    "578639": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578157": {
+    "578638": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:47:02+04:00"
+      "published_at": "2027-01-01T12:48:47+04:00"
     },
-    "578156": {
+    "578637": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578155": {
+    "578636": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578154": {
+    "578635": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578153": {
+    "578634": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578152": {
+    "578633": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578151": {
+    "578632": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578150": {
+    "578631": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578149": {
+    "578630": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578148": {
+    "578629": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578147": {
+    "578628": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:31:43+04:00"
+      "published_at": "2027-01-01T12:46:33+04:00"
     },
-    "578146": {
+    "578627": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:10+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578145": {
+    "578626": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:10+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578144": {
+    "578625": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:10+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578143": {
+    "578624": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:10+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578142": {
+    "578623": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:09+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578141": {
+    "578622": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:09+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578140": {
+    "578621": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:09+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578139": {
+    "578620": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:09+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578138": {
+    "578619": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:09+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578137": {
+    "578618": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:15:09+04:00"
+      "published_at": "2027-01-01T12:15:57+04:00"
     },
-    "578136": {
+    "578617": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578135": {
+    "578616": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578134": {
+    "578615": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578133": {
+    "578614": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578132": {
+    "578613": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578131": {
+    "578612": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578130": {
+    "578611": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578129": {
+    "578610": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578128": {
+    "578609": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578127": {
+    "578608": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T10:00:13+04:00"
+      "published_at": "2027-01-01T12:00:59+04:00"
     },
-    "578126": {
+    "578607": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578125": {
+    "578606": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578124": {
+    "578605": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578123": {
+    "578604": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578122": {
+    "578603": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578121": {
+    "578602": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578120": {
+    "578601": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578119": {
+    "578600": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578118": {
+    "578599": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578117": {
+    "578598": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:59:26+04:00"
+      "published_at": "2027-01-01T11:45:20+04:00"
     },
-    "578116": {
+    "578597": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578115": {
+    "578596": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578114": {
+    "578595": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578113": {
+    "578594": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578112": {
+    "578593": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578111": {
+    "578592": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578110": {
+    "578591": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578109": {
+    "578590": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578108": {
+    "578589": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578107": {
+    "578588": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:45:11+04:00"
+      "published_at": "2027-01-01T11:31:28+04:00"
     },
-    "578106": {
+    "578587": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578105": {
+    "578586": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578104": {
+    "578585": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578103": {
+    "578584": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578102": {
+    "578583": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578101": {
+    "578582": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578100": {
+    "578581": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578099": {
+    "578580": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578098": {
+    "578579": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578097": {
+    "578578": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:30:36+04:00"
+      "published_at": "2027-01-01T11:31:01+04:00"
     },
-    "578096": {
+    "578577": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578095": {
+    "578576": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578094": {
+    "578575": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578093": {
+    "578574": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578092": {
+    "578573": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578091": {
+    "578572": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578090": {
+    "578571": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578089": {
+    "578570": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578088": {
+    "578569": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578087": {
+    "578568": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:15:29+04:00"
+      "published_at": "2027-01-01T11:15:52+04:00"
     },
-    "578086": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578567": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578085": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578566": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578084": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578565": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578083": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578564": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578082": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578563": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578081": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578562": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578080": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578561": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578079": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578560": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578078": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578559": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578077": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-31T09:10:22+04:00"
+    "578558": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T11:00:50+04:00"
     },
-    "578076": {
+    "578557": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578075": {
+    "578556": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578074": {
+    "578555": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578073": {
+    "578554": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578072": {
+    "578553": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578071": {
+    "578552": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578070": {
+    "578551": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578069": {
+    "578550": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578068": {
+    "578549": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:22+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578067": {
+    "578548": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T09:05:21+04:00"
+      "published_at": "2027-01-01T10:45:28+04:00"
     },
-    "578066": {
+    "578547": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-31T08:02:54+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578065": {
+    "578546": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578064": {
+    "578545": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578063": {
+    "578544": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578062": {
+    "578543": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578061": {
+    "578542": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578060": {
+    "578541": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578059": {
+    "578540": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578058": {
+    "578539": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578057": {
+    "578538": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:28+04:00"
+      "published_at": "2027-01-01T10:30:32+04:00"
     },
-    "578056": {
+    "578537": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:55:27+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578055": {
+    "578536": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578054": {
+    "578535": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578053": {
+    "578534": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578052": {
+    "578533": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578051": {
+    "578532": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578050": {
+    "578531": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578049": {
+    "578530": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578048": {
+    "578529": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578047": {
+    "578528": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:17:11+04:00"
     },
-    "578046": {
+    "578527": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:45:16+04:00"
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578045": {
+    "578526": {
       "baseline_forwards": 0,
-      "published_at": "2026-12-30T21:27:58+04:00"
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578044": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578525": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578043": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578524": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578042": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578523": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578041": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578522": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578040": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578521": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578039": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578520": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578038": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578519": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578037": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578518": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T10:16:10+04:00"
     },
-    "578036": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578517": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578035": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T21:15:32+04:00"
+    "578516": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578034": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578515": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578033": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578514": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578032": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578513": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578031": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578512": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578030": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578511": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578029": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578510": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578028": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578509": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     },
-    "578027": {
-      "baseline_forwards": 1,
-      "published_at": "2026-12-30T20:45:18+04:00"
+    "578508": {
+      "baseline_forwards": 0,
+      "published_at": "2027-01-01T09:46:07+04:00"
     }
   }
 }
